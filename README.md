@@ -1,6 +1,6 @@
 <div align="center">
 
-![header](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,18,24&height=220&section=header&text=hola%20%E2%9C%A8%20soy% Sheila-Michelle&fontSize=38&fontColor=ffffff&animation=fadeIn)
+![header](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,18,24&height=220&section=header&text=hola%20%E2%9C%A8%20soy%20Sheila-Michelle&fontSize=38&fontColor=ffffff&animation=fadeIn)
 
 ### 💿 ☁️ estudiante de desarrollo ☁️ 💿
 *construyendo con código* 🫧
