@@ -2,7 +2,7 @@
 
 ![header](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,18,24&height=220&section=header&text=hola%20%E2%9C%A8%20soy%20Sheila-Michelle&fontSize=38&fontColor=ffffff&animation=fadeIn)
 
-### 💿 ☁️ estudiante de desarrollo ☁️ 💿
+### 💿 ☁️ estudiante de ingeniería en sistemas computacionales ☁️ 💿
 *construyendo con código* 🫧
 
 ![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=38BDF8&center=true&vCenter=true&width=480&lines=Java+%7C+C+%7C+Assembly+%F0%9F%90%AC;TypeScript+%7C+Next.js+%7C+Node.js+%E2%9C%A8;Linux+nerd+con+i3wm+%F0%9F%8C%B8;Buscando+mi+primera+pr%C3%A1ctica+%F0%9F%8E%80)
@@ -51,7 +51,7 @@
 
 ## 🎀 en equipo
 
-Me gusta trabajar en equipo con Git: ramas, pull requests y resolución de conflictos. En cada proyecto grupal explico en el README qué parte hice yo. 🌸
+Me gusta trabajar en equipo, crear cosas útiles y geniales. 🌸
 
 ---
 
@@ -68,7 +68,7 @@ Me gusta trabajar en equipo con Git: ramas, pull requests y resolución de confl
 
 <div align="center">
 
-*gracias por pasar por aquí* 🫧🦋✨
+*amo los gatitos y jugar videojuegos* 🫧🦋✨
 
 ![footer](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,18,24&height=100&section=footer)
 
