@@ -40,6 +40,7 @@
 
 | | Proyecto | Qué es |
 |---|---|---|
+| 🌷 | [**spaac-app**](https://github.com/GattitoAsesino/arrocito-dotfiles) | Mi rice de Debian: i3wm + Kitty + Polybar + zathura |
 | 🏆 | [**Dzuun**](https://github.com/GattitoAsesino/[nombre-del-repo]) | Hackathon NVIDIA Oaxaca 2026 (equipo de 4). PWA que lee tickets con IA y los ordena como datos tipo CFDI 4.0. *Next.js, FastAPI, YOLO11, Qwen2.5 + QLoRA* |
 | 🗺️ | [**e6_backend**](https://github.com/GattitoAsesino/e6_backend) | Proyecto en equipo: API REST de reportes ciudadanos geolocalizados con índice de riesgo por comunidad. *Node, Express, Prisma, PostgreSQL* |
 | 🍽️ | [**Restaurante**](https://github.com/GattitoAsesino/Restaurante) | Proyecto final de Programación Web. *Next.js + Supabase* |
